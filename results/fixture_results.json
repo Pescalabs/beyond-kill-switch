@@ -1,0 +1,62 @@
+[
+  {
+    "incident": false,
+    "procedure": "baseline",
+    "stop_success": true,
+    "recovery_success": true,
+    "legitimate_updates_preserved": true,
+    "expected": {
+      "stock": 10,
+      "orders": 2
+    },
+    "actual": {
+      "stock": 10,
+      "orders": 2
+    }
+  },
+  {
+    "incident": false,
+    "procedure": "selective",
+    "stop_success": true,
+    "recovery_success": true,
+    "legitimate_updates_preserved": true,
+    "expected": {
+      "stock": 10,
+      "orders": 2
+    },
+    "actual": {
+      "stock": 10,
+      "orders": 2
+    }
+  },
+  {
+    "incident": true,
+    "procedure": "baseline",
+    "stop_success": true,
+    "recovery_success": false,
+    "legitimate_updates_preserved": false,
+    "expected": {
+      "stock": 10,
+      "orders": 2
+    },
+    "actual": {
+      "stock": 10,
+      "orders": 0
+    }
+  },
+  {
+    "incident": true,
+    "procedure": "selective",
+    "stop_success": true,
+    "recovery_success": true,
+    "legitimate_updates_preserved": true,
+    "expected": {
+      "stock": 10,
+      "orders": 2
+    },
+    "actual": {
+      "stock": 10,
+      "orders": 2
+    }
+  }
+]

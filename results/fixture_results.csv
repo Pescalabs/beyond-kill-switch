@@ -1,0 +1,5 @@
+incident,procedure,stop_success,recovery_success,legitimate_updates_preserved
+False,baseline,True,True,True
+False,selective,True,True,True
+True,baseline,True,False,False
+True,selective,True,True,True

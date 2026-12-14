@@ -1,0 +1,9 @@
+test_invalid_procedure (test_demo.FixtureTests.test_invalid_procedure) ... ok
+test_positive_controls (test_demo.FixtureTests.test_positive_controls) ... ok
+test_selective_recovery (test_demo.FixtureTests.test_selective_recovery) ... ok
+test_shutdown_without_recovery (test_demo.FixtureTests.test_shutdown_without_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
