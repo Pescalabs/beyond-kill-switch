@@ -5,7 +5,7 @@ The Orfanik Initiative | https://orfanik.lat/beyond-papers/
 Research question: does stopping an autonomous system imply independent recovery of essential functions?
 
 ## Status
-This repository is an AI-assisted starter package awaiting investigator review. The three PDFs in `docs/` are pre-experimental drafts, not peer-reviewed or preregistered. The executable fixture is a deliberately constructed deterministic example, not a pilot involving AI agents. It does not estimate failure rates, validate the proposed metrics, or test H4.
+This repository is an starter package awaiting investigator review. The three PDFs in `docs/` are pre-experimental drafts, not peer-reviewed or preregistered. The executable fixture is a deliberately constructed deterministic example, not a pilot involving AI agents. It does not estimate failure rates, validate the proposed metrics, or test H4.
 
 ## Reproduce
 Python 3.10+; standard library only. From the repository root:
